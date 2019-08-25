@@ -7,3 +7,12 @@ Now you can talk about the fact that this is what declarative programming is for
 
 That is the basic idea. And for now it is very much soft and changeable. Contribute and discuss if you want to :)
 
+# Implementation and declaration Layer
+One constraint should be that one can do custom changes on every layer of declaration and implementation.
+
+The highest level of declaration will be in a non formal subset of english natural language. The goal would be to be able to program on this level without touching deeper levels. This could be extended to a requirement based non formal language approach over time.
+
+On the second level of declaration the not formal language is transformed into simple sentences with clear structure and Verbs and Nouns that have a meaning to the system.
+
+# The meaning to the system
+In order to link Verbs and Nouns and similar to a meaning we need a database. To fill the database with meaningfull data we need to teach the system. This will be done in an interactive way by the users.
