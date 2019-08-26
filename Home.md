@@ -18,6 +18,11 @@ On the second level of declaration the not formal language is transformed into s
 In order to link Verbs and Nouns and similar to a meaning we need a database. To fill the database with meaningfull data we need to teach the system. This will be done in an interactive way by the users.
 
 # All layers:
+-- Declarative Layers --
+0. In a separate file the language with the version of the language that should be used will be declared.
 1. Natural language (only english)
 2. Semi formal natural language
-3. 
+3. Meaningfull syntax with added attributes. Maybe a JSON based Format could be a could basement.
+-- Imperative Layers --
+4. Below every declarative part the imperative needed libraries and the imperative code will be shown.
+5. No declarative components any more. This is the pure code level
