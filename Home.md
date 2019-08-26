@@ -25,4 +25,6 @@ In order to link Verbs and Nouns and similar to a meaning we need a database. To
 3. Meaningfull syntax with added attributes. Maybe a JSON based Format could be a could basement.
 -- Imperative Layers --
 4. Below every declarative part the imperative needed libraries and the imperative code will be shown.
-5. No declarative components any more. This is the pure code level
+5. SW-Architecture level
+6. SW-Detail Design level
+7. No declarative components any more. This is the pure code level
